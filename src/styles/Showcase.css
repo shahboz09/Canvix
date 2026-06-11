@@ -1,0 +1,91 @@
+.showcase{
+    padding: 80px 0;
+    background: #f3f3f3;
+}
+
+.showcase-title{
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.showcase-title h1{
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.showcase-card{
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px 40px;
+}
+
+.showcase-card img{
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+}
+
+.card1,
+.card2,
+.card3,
+.card4{
+    display: flex;
+    flex-direction: column;
+}
+
+.card1 h2,
+.card2 h2,
+.card3 h2,
+.card4 h2{
+    font-size: 32px;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.card1 p,
+.card2 p,
+.card3 p,
+.card4 p{
+    font-size: 15px;
+    color: #666;
+}
+
+/* O'ng ustundagi button */
+.card2 button{
+    width: fit-content;
+    margin-left: auto;
+    margin-bottom: 25px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    background: #111;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.card2 button img{
+    width: 18px;
+    height: 18px;
+}
+
+/* Rasmga o‘xshash joylashuv */
+.card1{
+    margin-top: 10px;
+}
+
+.card2{
+    margin-top: 40px;
+}
+
+.card3{
+    margin-top: -30px;
+}
+
+.card4{
+    margin-top: 60px;
+}

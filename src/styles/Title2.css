@@ -1,0 +1,60 @@
+.title2{
+    width: 100%;
+    min-height: 100vh;
+    background: #090d13;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 90px;
+    box-sizing: border-box;
+    position: relative;
+}
+.title-img{
+width: 80%;
+}
+.title3{
+    width: 50%;
+}
+.title3 h1{
+     color: white;
+    font-size: 68px;
+    line-height: 1.15;
+    font-weight: 700;
+}
+.title3 h3 {
+     color: #59d6d0;
+}
+.title3 p{
+    color: #b5b5b5;
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 35px;
+}
+.title3 button{
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.title3 button p{
+    color: black;
+    margin: 0;
+    font-size: 14px;
+}
+.title3 button img{
+    width: 20px;
+    height: 20px;
+}
+.results {
+    display: flex;
+    justify-content: space-between;
+}
+.results h2{
+    color: #59d6d0;
+}

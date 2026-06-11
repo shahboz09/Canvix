@@ -1,0 +1,16 @@
+.numbers{
+    padding: 80px ;
+
+}
+.results{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.result{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
