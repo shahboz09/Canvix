@@ -54,6 +54,7 @@ width: 80%;
 .results {
     display: flex;
     justify-content: space-between;
+        
 }
 .results h2{
     color: #59d6d0;

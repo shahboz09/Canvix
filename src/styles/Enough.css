@@ -1,0 +1,29 @@
+.enough{
+    background-image: url("../assets/enough.png");
+    background-repeat: no-repeat;
+    padding-bottom: 90px;
+    padding: 80px;
+    padding-bottom: 80px;
+    background-position: center;
+    text-align: center;
+    gap: 20px;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    
+}
+.enough-title{
+    padding-bottom: 90px;
+}
+.enough h1{
+    color: white;
+    font-size: 50px
+}
+.enough button{
+    font-size: 15px;
+    padding: 5px;
+    border-radius: 20px;
+    border: none;
+
+}

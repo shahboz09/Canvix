@@ -10,14 +10,16 @@ export default function Hero() {
         <section className="hero">
             <div className="title">
                 <h1>
-                    Ready to take your <br /><span> Business Growth</span> <br /> to the next level?
+                    Ready to take your 
+                    <span> Business Growth</span> 
+                         to the next level?
                 </h1>
                 <p>
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit- et ut <br />
                     massa libero egestas malesuada viverra gravida libero cursus <br />
                     nulla leo pulvinar.
                 </p>
-                <button> <img src={btn} alt="" /> <p>Start your Free Trial</p> </button>
+                <a href="/project" className="btn"> <p>Start your Free Trial</p></a>   
             </div>
 
             <div className="brands">
