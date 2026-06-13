@@ -1,4 +1,7 @@
 .ourpotfolio{
     background-color: black;
     font-size: large;
+    color: white;
+    display: flex;
+    justify-content: center;
 }

@@ -1,5 +1,4 @@
 import  "../styles/Hero.css";
-import btn from  "../assets/herobtn.png"
 import btn1 from   "../assets/vector1.png"
 import btn2 from   "../assets/vector2.png"
 import btn3 from   "../assets/vector3.png"
