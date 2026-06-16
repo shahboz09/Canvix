@@ -38,22 +38,18 @@
     font-weight: 700;
     margin-bottom: 25px;
 }
-
-.div_1 h1 span{
-    color: #55d6e8;
-    text-decoration: underline;
-}
-
 .div_1 p{
     color: #cfcfcf;
     line-height: 1.7;
     margin-bottom: 40px;
 }
-
+.div_1 span{
+    color: #64CCC5;
+    font-size: 80px;
+}
 .div_1 img{
     width: 180px;
 }
-
 .div_2{
     width: 50%;
     display: flex;
