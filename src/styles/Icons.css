@@ -1,0 +1,48 @@
+.icons-border {
+    background: linear-gradient(90deg, #007bff, #ff00aa);
+    padding: 10px;
+    border-radius: 8px;
+    margin: 80px;
+}
+
+
+.library-title {
+    background: white;
+    border-radius: 5px;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 350px;
+}
+
+
+.lbr2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.lbr2 img {
+    width: 55px;
+}
+
+
+.library-title h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+
+.library-title p {
+    margin-top: 8px;
+}
+
+
+.library-title a {
+    background: #0b0640;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+}

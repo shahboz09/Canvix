@@ -23,6 +23,7 @@ export default function Footer (){
                     <a href="/contact   ">Contact Us</a>
                     <a href="/project">Portfolio</a>
                     <a href="/detail">Portfolio Single</a>
+                    <a href="/library">Library</a>
                 </div>
 
 
