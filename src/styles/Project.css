@@ -1,0 +1,18 @@
+.photos{
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    align-items: center;
+
+}
+.trio{
+    width: 1300px;
+    height: 470px;
+    display: flex;
+    justify-content:center ;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+.trio2{
+    margin: 10PX;
+}

@@ -1,7 +1,11 @@
 .ourpotfolio{
     background-color: black;
-    font-size: large;
+    font-size: 45px;
     color: white;
     display: flex;
     justify-content: center;
+    padding: 120px;
+    margin: 130px;
+    border-radius: 20px;
+    width: 1000px;
 }

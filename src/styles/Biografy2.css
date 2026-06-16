@@ -1,0 +1,10 @@
+.one-two-three{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 80px;
+}
+.two{
+    margin-right: 39px;
+}

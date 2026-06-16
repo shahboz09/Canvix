@@ -1,0 +1,36 @@
+.astranaut{
+    margin: 65px;
+    margin-top: -0px;
+}
+.moon {
+    position: relative;
+}
+.info10 {
+    position: absolute;
+    left: 50%;
+    bottom: -50px;
+    transform: translateX(-50%);
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.info10 > div {
+    background: black;
+    color: white;
+
+    padding: 25px 35px;
+    flex: 1;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+.info10 h3 {
+    margin: 0 0 15px;
+}
+
+.info10 p {
+    margin: 0;
+}
